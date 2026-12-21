@@ -1,0 +1,20 @@
+name: Kamea
+version: "1.0.0"
+status: experimental
+author: "@bradleymoore1"
+description: >
+  A 7x7 race between captures and holding two colors on the far rank.
+  Each landing changes movement. Does a player recognize a win this turn?
+tags: [sequential, backward-induction, two-player, perfect-information]
+ontology:
+  action_space: discrete
+  information_structure: perfect
+  payoff_structure: zero_sum
+  timing: sequential
+players: {min: 2, max: 2}
+config_schema:
+  game: {type: string, const: kamea}
+  players: {type: integer, const: 2}
+  seed: {type: [integer, "null"], default: null}
+  system_prompt: {type: string, default: ""}
+example_config: {game: kamea, players: 2, seed: null, system_prompt: ""}

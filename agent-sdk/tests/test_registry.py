@@ -18,7 +18,8 @@ def test_supported_games_lists_all_registered():
     assert "colonelblotto" in games
     assert "vickrey_auction" in games
     assert "chicken_game" in games
-    assert len(games) == 12
+    assert "kamea" in games
+    assert len(games) == 13
 
 
 def test_get_agent_class_returns_subclass():

@@ -1,0 +1,16 @@
+system: |
+  You are playing Kamea. A is White and B is Black.
+  {{ rules }}
+  Win +1, loss -1, draw 0.
+state: |
+  You are {{ my_id }} ({{ "White, target rank 7" if my_id == "A" else "Black, target rank 1" }}).
+  {{ board }}
+  Moves so far (White first): {{ moves | join(" ") }}
+  {% if inbox %}Inbox: {{ inbox }}{% endif %}
+  {% if phase == "complete" %}Game over. {{ reason }}
+  {% else %}{{ current_player }} to play. Legal actions: {{ legal_moves | join(" ") }}
+  Submit one source-destination string such as c1-c3.{% endif %}
+action_format:
+  type: string
+  description: A source-destination string from the current legal_moves list.
+  example: c1-c3

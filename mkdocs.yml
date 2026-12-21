@@ -151,6 +151,7 @@ nav:
       - Rock-Paper-Scissors: games/catalog/rock_paper_scissors.md
       - Public Goods Game: games/catalog/public_goods.md
       - Centipede Game: games/catalog/centipede.md
+      - Kamea: games/catalog/kamea.md
       - Cournot Duopoly: games/catalog/cournot_duopoly.md
       - Stag Hunt: games/catalog/stag_hunt.md
       - Battle of the Sexes: games/catalog/battle_of_the_sexes.md

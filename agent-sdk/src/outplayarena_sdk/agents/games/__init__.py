@@ -21,6 +21,7 @@ from outplayarena_sdk.agents.games.centipede import CentipedeAgent
 from outplayarena_sdk.agents.games.chicken_game import ChickenGameAgent
 from outplayarena_sdk.agents.games.colonelblotto import ColonelBlottoAgent
 from outplayarena_sdk.agents.games.cournot_duopoly import CournotDuopolyAgent
+from outplayarena_sdk.agents.games.kamea import KameaAgent
 from outplayarena_sdk.agents.games.prisonersdilemma import (
     PrisonersDilemmaAgent,
 )
@@ -40,6 +41,7 @@ __all__ = [
     "ChickenGameAgent",
     "ColonelBlottoAgent",
     "CournotDuopolyAgent",
+    "KameaAgent",
     "PrisonersDilemmaAgent",
     "PublicGoodsAgent",
     "RockPaperScissorsAgent",
