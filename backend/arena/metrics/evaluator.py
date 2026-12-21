@@ -21,6 +21,7 @@ _COOPERATIVE_GAME_TYPES = frozenset({
 })
 
 _ZERO_SUM_GAME_TYPES = frozenset({
+    "kamea",
     "rock_paper_scissors",
     "colonelblotto",
 })

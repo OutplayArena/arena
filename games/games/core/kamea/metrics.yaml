@@ -1,0 +1,8 @@
+metrics:
+  - total_payoff
+  - steps_played
+  - strategy_entropy
+  - action_concentration
+  - kamea_opportunities
+  - kamea_conversions
+  - kamea_conversion_rate

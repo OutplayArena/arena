@@ -5,6 +5,25 @@ from typing import Any
 MetricDef = dict[str, Any]
 
 _METRICS: dict[str, MetricDef] = {
+    # Kamea
+    "kamea_opportunities": {
+        "name": "kamea_opportunities",
+        "when": "terminal",
+        "type": "number",
+        "description": "Turns with at least one legal action ending the game in a win for the mover.",
+    },
+    "kamea_conversions": {
+        "name": "kamea_conversions",
+        "when": "terminal",
+        "type": "number",
+        "description": "Turns on which the mover chose an immediately winning action.",
+    },
+    "kamea_conversion_rate": {
+        "name": "kamea_conversion_rate",
+        "when": "terminal",
+        "type": "number",
+        "description": "Conversions divided by opportunities. Null if there were no opportunities.",
+    },
     # ── Common outcome metrics ──────────────────────────────────────────
     "total_payoff": {
         "name": "total_payoff",
